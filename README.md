@@ -83,7 +83,7 @@ Before running the project, make sure you have:
 ### 1. Clone the Repository
 
 ```bash
-[git clone YOUR_GITHUB_REPOSITORY_URL](https://github.com/Abdullah-Masoud-AM/IBM-Toll-Data-ETL.git)
+[(https://github.com/Abdullah-Masoud-AM/IBM-Toll-Data-ETL.git)]
 ```
 
 ### 2. Navigate to the Project Directory
