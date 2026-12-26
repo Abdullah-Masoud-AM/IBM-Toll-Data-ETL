@@ -151,8 +151,8 @@ Through this project, I gained practical experience in:
 
 **Abdullah Masoud**
 
-Docker Hub:([https://hub.docker.com/u/abdullah0155](https://hub.docker.com/repository/docker/abdullah0155/ibm-toll-etl/general))
-
+GitHub: https://github.com/Abdullah-Masoud-AM
+Docker Hub: https://hub.docker.com/u/abdullah0155
 ---
 
 *This project was developed as part of my journey in learning Data Engineering and building practical ETL solutions.*
